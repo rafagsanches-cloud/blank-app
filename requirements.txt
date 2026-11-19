@@ -1,1 +1,7 @@
 streamlit
+pandas
+openpyxl
+python-docx
+reportlab
+pdfplumber
+pytest
