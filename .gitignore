@@ -162,3 +162,16 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+# chuva_sp: downloads e arquivos intermediários
+dados/cache/
+.Rhistory
+.RData
+
+# app macOS
+macos/build/
+
+# app Windows
+build/
+dist/
+dist_instalador/
+*.spec
