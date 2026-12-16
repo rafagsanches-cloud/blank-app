@@ -1,10 +1,11 @@
 # Chuva em São Paulo por UGRHI: satélites e postos pluviométricos (1980–2026)
 
-Este repositório reúne três peças que trabalham juntas:
+Este repositório reúne quatro peças que trabalham juntas:
 
 1. `chuva_sp/` – programa em Python que baixa as estimativas de chuva por satélite (CHIRPS, IMERG, PERSIANN, CMORPH e GPCP) e os postos pluviométricos de SP, calcula a chuva média de cada uma das 22 UGRHIs e grava tudo em Excel, nas escalas anual, mensal, diária e horária.
 2. `streamlit_app.py` – aplicativo para consultar séries, mapas, extremos, postos e validação, baixar as planilhas e buscar novos períodos direto das fontes.
-3. `R/` – o **ClimdexSP**, programa em R no estilo do RClimDex: controle de qualidade, índices ETCCDI de precipitação, tendências (linear, Mann-Kendall e Sen), validação satélite × posto e interface gráfica em Shiny. Inclui também a conversão dos limites das UGRHIs para objeto `sf`.
+3. `pages/2_🧰_Ferramentas_da_metodologia.py` – página do mesmo aplicativo com as cinco etapas da metodologia do *Atlas das chuvas diárias de SP*: controle de qualidade, homogeneidade (Pettitt, SNHT, Buishand) e vizinhos para preencher falhas; índices ETCCDI com Mann-Kendall (Hamed-Rao), Sen e FDR, e regiões homogêneas (Ward + k-médias); GEV por máxima verossimilhança ou momentos-L com bootstrap; satélites nos dias acima de P95/P99 (POD, FAR, CSI); correlação e compostos com ONI, ODP, AMO e SAM a partir de um CSV enviado. Os mapas de todos os postos usam `dados/processados/metodologia/`.
+4. `R/` – o **ClimdexSP**, programa em R no estilo do RClimDex: controle de qualidade, índices ETCCDI de precipitação, tendências (linear, Mann-Kendall e Sen), validação satélite × posto e interface gráfica em Shiny. Inclui também a conversão dos limites das UGRHIs para objeto `sf`.
 
 Os arquivos já processados estão em `saidas/` e `dados/`, prontos para uso.
 

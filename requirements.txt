@@ -16,3 +16,5 @@ icechunk>=1.0
 shapely>=2.1
 geopandas>=1.0
 pyogrio>=0.7
+pymannkendall>=1.4
+pyhomogeneity>=1.1
