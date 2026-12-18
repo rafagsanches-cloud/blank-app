@@ -166,6 +166,7 @@ with st.sidebar:
     anos = st.slider("Período", 1980, dt.date.today().year, (1981, dt.date.today().year))
     st.divider()
     st.caption("Código: pacote `chuva_sp` (Python) e `R/ClimdexSP.R` (índices tipo RClimDex).")
+    st.markdown("**Desenvolvido por Rafael Grecco Sanches** · 2026")
 
 abas = st.tabs(["📈 Séries", "🗺️ Mapa", "⚡ Extremos (ETCCDI)", "📍 Postos", "✅ Validação", "🛰️ Produtos e fontes", "⬇️ Excel e busca"])
 

@@ -181,6 +181,7 @@ def baixar(df: pd.DataFrame, nome: str, rotulo="⬇️ Baixar tabela (CSV)"):
 
 # ------------------------------------------------------------------ seleção
 st.title("🧰 Ferramentas da metodologia")
+st.sidebar.markdown("**Desenvolvido por Rafael Grecco Sanches** · 2026")
 st.caption("As cinco etapas do projeto *Atlas das chuvas diárias do Estado de São Paulo*, rodando sobre os dados "
            "do Chuva SP: postos da ANA (HidroWeb), média dos postos por UGRHI e satélites. Período 1980–2025.")
 
