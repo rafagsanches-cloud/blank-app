@@ -1,5 +1,7 @@
 # Chuva em São Paulo por UGRHI: satélites e postos pluviométricos (1980–2026)
 
+Desenvolvido por **Rafael Grecco Sanches** (2026). App on-line: https://blank-app-nbl9p6ee5n8.streamlit.app
+
 Este repositório reúne quatro peças que trabalham juntas:
 
 1. `chuva_sp/` – programa em Python que baixa as estimativas de chuva por satélite (CHIRPS, IMERG, PERSIANN, CMORPH e GPCP) e os postos pluviométricos de SP, calcula a chuva média de cada uma das 22 UGRHIs e grava tudo em Excel, nas escalas anual, mensal, diária e horária.
